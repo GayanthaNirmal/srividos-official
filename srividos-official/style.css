@@ -1,0 +1,21 @@
+/*
+Theme Name:        Sri-Videos Official Pro
+Theme URI:         https://example.com/sri-videos
+Author:            Sri-Videos Studio
+Author URI:        https://example.com
+Description:       Block theme for a video selling site. Videos and subjects are managed like posts, every screen is editable in the block editor, and the demo content is installed with one click when the theme is activated.
+Requires at least: 6.5
+Tested up to:      6.6
+Requires PHP:      7.4
+Version:           1.12.1
+License:           GNU General Public License v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       sri-videos
+Tags:              full-site-editing, block-patterns, one-column, custom-colors, custom-menu, editor-style, translation-ready, block-styles, wide-blocks
+
+Sri-Videos Official is distributed under the terms of the GNU GPL v2 or later.
+
+The visible styles live in assets/css/theme.css and the design tokens in theme.json.
+This file only carries the theme header, which is where WordPress reads the theme
+name and version from.
+*/

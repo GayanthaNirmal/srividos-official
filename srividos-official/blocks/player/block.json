@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/player",
+	"title": "Video player",
+	"category": "sri-videos",
+	"icon": "video-alt3",
+	"description": "The player with the free preview limit and the unlock overlay. Use it on the single video template.",
+	"keywords": [ "player", "video", "paywall" ],
+	"textdomain": "sri-videos",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"attributes": {
+		"paywallTitle":  { "type": "string", "default": "Unlock all videos to keep watching" },
+		"paywallNote":   { "type": "string", "default": "You have watched the free %1$s preview. One payment opens this %2$s class and every other video on the site - not just this one." },
+		"unlockLabel":   { "type": "string", "default": "Unlock & Continue" },
+		"replayLabel":   { "type": "string", "default": "Watch preview again" },
+		"showStats":     { "type": "boolean", "default": true },
+		"showAdded":     { "type": "boolean", "default": true },
+		"showTeacher":   { "type": "boolean", "default": true },
+		"extraStats": {
+			"type": "array",
+			"default": [ "Note PDF included", "HD 1080p" ],
+			"items": { "type": "string" }
+		}
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/keypoints",
+	"title": "What this class covers",
+	"category": "sri-videos",
+	"icon": "yes-alt",
+	"description": "The ticked list written in the video's own What this class covers box.",
+	"keywords": [ "list", "points", "covers", "included" ],
+	"textdomain": "sri-videos",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": { "margin": true }
+	},
+	"attributes": {
+		"heading": { "type": "string", "default": "" }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

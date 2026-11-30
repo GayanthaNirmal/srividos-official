@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/members",
+	"title": "Paid students panel",
+	"category": "sri-videos",
+	"icon": "groups",
+	"description": "A header button that slides out a panel listing the students who have paid.",
+	"keywords": [ "members", "students", "paid", "panel" ],
+	"textdomain": "sri-videos",
+	"supports": {
+		"html": false,
+		"anchor": true
+	},
+	"attributes": {
+		"label":     { "type": "string",  "default": "Paid Members" },
+		"showLabel": { "type": "boolean", "default": true },
+		"startOpen": { "type": "boolean", "default": false },
+		"heading":   { "type": "string",  "default": "Paid Members" },
+		"intro":     { "type": "string",  "default": "Students already watching the full library." },
+		"count":     { "type": "number",  "default": 20 },
+		"showPlan":  { "type": "boolean", "default": true },
+		"showNote":  { "type": "boolean", "default": true },
+		"showTotal": { "type": "boolean", "default": true }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

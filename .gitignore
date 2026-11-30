@@ -1,0 +1,28 @@
+# Editor / tool folders
+.claude/
+.vscode/
+.idea/
+
+# Private notes
+PROJECT-LOG.md
+
+# Secrets and local config
+.env
+.env.*
+*.env
+wp-config.php
+*.pem
+*.key
+auth.json
+secrets.*
+
+# Build output and logs
+*.zip
+*.log
+debug.log
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

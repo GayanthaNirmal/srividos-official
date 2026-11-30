@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/price",
+	"title": "Library price",
+	"category": "sri-videos",
+	"icon": "tag",
+	"description": "Prints the one price that unlocks the whole library, so it is never out of date in two places.",
+	"keywords": [ "price", "cost", "unlock" ],
+	"textdomain": "sri-videos",
+	"supports": {
+		"html": false,
+		"typography": { "fontSize": true, "fontFamily": true },
+		"color": { "text": true, "background": false }
+	},
+	"attributes": {
+		"kind":     { "type": "string",  "default": "price" },
+		"showWas":  { "type": "boolean", "default": true },
+		"inline":   { "type": "boolean", "default": false },
+		"decimals": { "type": "boolean", "default": false }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

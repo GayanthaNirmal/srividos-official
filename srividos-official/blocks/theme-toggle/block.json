@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/theme-toggle",
+	"title": "Light / dark switch",
+	"category": "sri-videos",
+	"icon": "visibility",
+	"description": "The sun and moon button that switches the site between light and dark.",
+	"keywords": [ "theme", "dark", "light", "mode" ],
+	"textdomain": "sri-videos",
+	"supports": { "html": false },
+	"attributes": {},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/subject-grid",
+	"title": "Subject tiles",
+	"category": "sri-videos",
+	"icon": "layout",
+	"description": "The staggered tiles of subjects. Each tile plays its own short clip.",
+	"keywords": [ "subject", "category", "tiles", "bento" ],
+	"textdomain": "sri-videos",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": { "margin": true, "padding": true },
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"count":       { "type": "number",  "default": 12 },
+		"hideEmpty":   { "type": "boolean", "default": false },
+		"buttonLabel": { "type": "string",  "default": "Explore" }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

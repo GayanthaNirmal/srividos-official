@@ -1,0 +1,77 @@
+<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"div","className":"shell","layout":{"type":"default"}} -->
+<div class="wp-block-group shell"><!-- wp:spacer {"height":"var(--nav-h, 76px)"} -->
+<div style="height:var(--nav-h, 76px)" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:group {"tagName":"main","className":"watch-wrap","layout":{"type":"default"}} -->
+<main class="wp-block-group watch-wrap"><!-- wp:group {"className":"crumbs","layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group crumbs"><!-- wp:paragraph -->
+<p><a href="/">Home</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"sep"} -->
+<p class="sep">/</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"sv_subject"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:columns {"className":"watch-grid"} -->
+<div class="wp-block-columns watch-grid"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:sri-videos/player /-->
+
+<!-- wp:post-title {"level":1,"className":"lesson-title"} /-->
+
+<!-- wp:sri-videos/video-pills /-->
+
+<!-- wp:post-content {"className":"lesson-desc","layout":{"type":"constrained"}} /-->
+
+<!-- wp:sri-videos/keypoints /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"330px"} -->
+<div class="wp-block-column" style="flex-basis:330px"><!-- wp:sri-videos/video-meta /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></main>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"section section--tight sv-comments","layout":{"type":"constrained"}} -->
+<div class="wp-block-group section section--tight sv-comments"><!-- wp:comments -->
+<div class="wp-block-comments"><!-- wp:comments-title {"level":2} /-->
+
+<!-- wp:comment-template -->
+<!-- wp:columns {"className":"sv-comment"} -->
+<div class="wp-block-columns sv-comment"><!-- wp:column {"width":"40px"} -->
+<div class="wp-block-column" style="flex-basis:40px"><!-- wp:avatar {"size":36,"style":{"border":{"radius":"999px"}}} /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group"><!-- wp:comment-author-name {"fontSize":"small"} /-->
+
+<!-- wp:comment-date {"fontSize":"tiny"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:comment-content {"fontSize":"small"} /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- /wp:comment-template -->
+
+<!-- wp:comments-pagination -->
+<!-- wp:comments-pagination-previous /-->
+<!-- wp:comments-pagination-numbers /-->
+<!-- wp:comments-pagination-next /-->
+<!-- /wp:comments-pagination -->
+
+<!-- wp:post-comments-form /--></div>
+<!-- /wp:comments --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"section section--tight","layout":{"type":"default"}} -->
+<div class="wp-block-group section section--tight"><!-- wp:sri-videos/related /--></div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /--></div>
+<!-- /wp:group -->

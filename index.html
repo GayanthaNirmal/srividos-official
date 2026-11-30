@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri-Videos Official — A/L Class Video Library</title>
+<meta name="description" content="Recorded theory, revision and paper classes from Sri Lanka's top A/L teachers. Watch free samples any time, unlock the full lesson when you are ready.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  /* set the theme before first paint so there is no white flash */
+  try {
+    var t = null;
+    try { t = JSON.parse(localStorage.getItem("srividos:theme")); } catch (e) {}
+    if (t !== "dark" && t !== "light") {
+      t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    document.documentElement.setAttribute("data-theme", t);
+  } catch (e) {}
+  /* the age gate covers the page until it has been answered */
+  try {
+    if (JSON.parse(localStorage.getItem("srividos:age")) === "ok") {
+      document.documentElement.setAttribute("data-age", "ok");
+    }
+  } catch (e) {}
+</script>
+</head>
+<body data-page="home">
+<!-- ================= age gate ================= -->
+<div class="age-gate" data-age-gate role="dialog" aria-modal="true" aria-labelledby="age-q">
+  <div class="age-card" data-age-card>
+    <span class="brand">Sri-Videos<sup>Official</sup></span>
+    <h2 id="age-q">Notice to Users</h2>
+    <p>This website contains age-restricted materials including nudity and explicit
+       depictions of sexual activity. By entering, you affirm that you are at least 18
+       years of age or the age of majority in the jurisdiction you are accessing the
+       website from and you consent to viewing sexually explicit content.</p>
+    <div class="age-actions">
+      <button class="btn btn--dark" data-age-yes>Yes, I am 18 or older</button>
+      <button class="btn btn--outline" data-age-no>No, I am under 18</button>
+    </div>
+    <p class="demo-note">Your answer is remembered on this device only.</p>
+  </div>
+</div>
+
+
+<!-- ================= announcement strip ================= -->
+<div class="topbar">
+  <span><strong>Special offer!</strong> Every class now just Rs. 99.00 <s>Rs. 1,999.00</s> — offer ends soon</span>
+  <span class="countdown" data-countdown>48:30</span>
+</div>
+
+<div class="shell">
+
+  <!-- ================= nav ================= -->
+  <nav class="nav">
+    <a class="brand" href="index.html">Sri-Videos<sup>Official</sup></a>
+    <div class="nav-links">
+      <a href="#categories">Categories</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#packages">Packages</a>
+      <a href="watch.html?cat=physics">Free Class</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button data-search>
+        <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <span class="label">Search</span>
+      </button>
+      <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" title="Light / dark mode">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.3 6.3 4.8 4.8M19.2 19.2l-1.5-1.5M17.7 6.3l1.5-1.5M4.8 19.2l1.5-1.5"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2z"/></svg>
+      </button>
+      <button class="nav-burger" data-menu aria-label="Open menu" aria-expanded="false">
+        <svg class="bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= hero ================= -->
+  <header class="hero">
+    <div class="hero-bg">
+      <video src="assets/videos/50422-360.mp4#t=2" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="hero-inner">
+      <h1>Sri-Videos Official</h1>
+      <p>Sir's full theory, revision and paper classes — recorded in the studio and uploaded the same day. Browse by subject, watch the free preview, and unlock the full class whenever you are ready.</p>
+      <a class="btn btn--light" href="#lessons">Start Watching</a>
+    </div>
+  </header>
+
+  <!-- ================= new lessons ================= -->
+  <section class="section" id="lessons">
+    <div class="section-head reveal">
+      <h2>New Lessons</h2>
+      <p>Fresh recordings from this week's classes — every subject includes a free preview before you pay.</p>
+    </div>
+    <div class="grid-cards" data-new-lessons></div>
+    <div class="section-foot reveal">
+      <a class="btn btn--dark" href="watch.html?cat=combined-maths">See All</a>
+    </div>
+  </section>
+
+  <!-- ================= categories + all access price ================= -->
+  <section class="section section--tight" id="categories">
+    <div class="section-head reveal">
+      <h2>Browse by Subject</h2>
+      <p>Pick your subject and the class starts playing — free lessons open straight away, everything else after one unlock.</p>
+    </div>
+
+    <div class="access-band reveal">
+      <div class="access-copy">
+        <span class="access-kicker">One payment · every subject</span>
+        <h3>Unlock all videos, not one subject</h3>
+        <p>There is no separate price for each subject or each class. A single payment opens
+           every video on Sri-Videos — Combined Maths, Physics, Chemistry, Biology, ICT and
+           Accounting — and you can re-watch them as many times as you like.</p>
+      </div>
+      <div class="access-buy">
+        <div class="access-price">Rs. 99<small>Rs. 1,999</small></div>
+        <span class="access-note">one time payment · all subjects</span>
+        <button class="btn btn--dark" data-unlock-all>Unlock all videos</button>
+      </div>
+    </div>
+
+    <div class="bento" data-categories></div>
+  </section>
+
+  <!-- ================= promo split ================= -->
+  <section class="promo" id="packages">
+    <div class="promo-media reveal">
+      <video src="assets/videos/wm-preview-2.mp4#t=1" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="reveal">
+      <h2>Watch Sir's Classes From Anywhere in Sri Lanka</h2>
+      <p>No traffic, no crowded hall, no missed class. Every lesson is recorded in the Colombo studio and uploaded the same evening — rewind, re-watch and revise as many times as you like on your phone, tablet or laptop.</p>
+      <div class="kicker">Enrol before the term starts!</div>
+      <div class="big">50%</div>
+      <a class="btn btn--dark" href="#categories">View Packages</a>
+    </div>
+  </section>
+
+  <!-- ================= newsletter ================= -->
+  <section class="newsletter" id="contact">
+    <video src="assets/videos/6102-360.mp4#t=1" autoplay muted loop playsinline preload="metadata"></video>
+    <div class="newsletter-inner">
+      <h2>Join Our Free Lesson Updates</h2>
+      <p>Get new lesson alerts, free model papers and revision tips before every term test — straight to your inbox.</p>
+      <form class="subscribe" data-subscribe>
+        <input type="email" placeholder="Your Email" required>
+        <button class="btn btn--light" type="submit">Submit</button>
+      </form>
+      <div class="form-note"></div>
+    </div>
+  </section>
+
+  <!-- ================= footer ================= -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <span class="brand">Sri-Videos<sup>Official</sup></span>
+        <p class="footer-about">Recorded A/L class videos from Sri Lanka's top teachers. Learn at your own pace, revise as many times as you need.</p>
+      </div>
+      <div>
+        <h4>Student Care</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">How to Pay</a></li>
+          <li><a href="#">Unlock Status</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 9h2.5V6H14c-2.2 0-3.5 1.4-3.5 3.6V11H8.5v3h2V22h3.2v-8h2.4l.4-3h-2.8V9.9c0-.6.2-.9.9-.9z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c2.7 0 3 0 4 .1 1 0 1.6.2 2 .4.5.2.9.5 1.3.9.4.4.7.8.9 1.3.2.4.3 1 .4 2 .1 1 .1 1.3.1 4s0 3-.1 4c0 1-.2 1.6-.4 2-.2.5-.5.9-.9 1.3-.4.4-.8.7-1.3.9-.4.2-1 .3-2 .4-1 .1-1.3.1-4 .1s-3 0-4-.1c-1 0-1.6-.2-2-.4a3.6 3.6 0 0 1-1.3-.9 3.6 3.6 0 0 1-.9-1.3c-.2-.4-.3-1-.4-2-.1-1-.1-1.3-.1-4s0-3 .1-4c0-1 .2-1.6.4-2 .2-.5.5-.9.9-1.3.4-.4.8-.7 1.3-.9.4-.2 1-.3 2-.4 1-.1 1.3-.1 4-.1zm0 3.3a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 2.3a4.2 4.2 0 1 1 0 8.4 4.2 4.2 0 0 1 0-8.4zM18.9 5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.5a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.7c.2.9.9 1.6 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12zM10 15V9l5.2 3L10 15z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3l-6.6 7.5L21.7 21h-5.9l-4.3-5.6L6.4 21h-3l7-8L2.6 3h6l3.9 5.2L17.5 3zm-1 16.2h1.7L8.1 4.7H6.3l10.2 14.5z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Sri-Videos Official — All Rights Reserved</span>
+      <span class="meta">
+        <span>LKR Rs | English</span>
+      </span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

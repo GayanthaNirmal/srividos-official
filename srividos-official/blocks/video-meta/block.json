@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/video-meta",
+	"title": "Unlock panel",
+	"category": "sri-videos",
+	"icon": "unlock",
+	"description": "The panel beside the player: teacher, price, unlock button and what is included.",
+	"keywords": [ "unlock", "buy", "price", "panel" ],
+	"textdomain": "sri-videos",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": { "margin": true }
+	},
+	"attributes": {
+		"unlockLabel":    { "type": "string", "default": "Unlock all videos" },
+		"playLabel":      { "type": "string", "default": "Play lesson" },
+		"previewLabel":   { "type": "string", "default": "Watch free preview" },
+		"teacherRole":    { "type": "string", "default": "Class teacher" },
+		"noteFree":       { "type": "string", "default": "No payment needed - watch the full class now." },
+		"noteUnlocked":   { "type": "string", "default": "You have full access - every video on the site is open." },
+		"noteLocked":     { "type": "string", "default": "This is not the price of one video. One payment unlocks all %s videos in every subject." },
+		"unlockedFlag":   { "type": "string", "default": "Unlocked — you can watch every video any time." },
+		"perks": {
+			"type": "array",
+			"default": [
+				"Unlimited re-watch until the term ends",
+				"Works on phone, tablet and laptop",
+				"Every video in every subject included",
+				"New classes added the same day"
+			],
+			"items": { "type": "string" }
+		}
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

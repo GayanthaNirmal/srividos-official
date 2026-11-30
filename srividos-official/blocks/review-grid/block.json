@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/review-grid",
+	"title": "Review cards",
+	"category": "sri-videos",
+	"icon": "star-filled",
+	"description": "Published reviews as a grid of cards.",
+	"keywords": [ "reviews", "testimonials", "rating", "feedback" ],
+	"textdomain": "sri-videos",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"attributes": {
+		"count":      { "type": "number",  "default": 9 },
+		"columns":    { "type": "number",  "default": 3 },
+		"minRating":  { "type": "number",  "default": 0 },
+		"showSource": { "type": "boolean", "default": false }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

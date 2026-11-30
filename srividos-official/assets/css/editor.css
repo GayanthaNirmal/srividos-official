@@ -1,0 +1,27 @@
+/* Sidebar panels and term screens - admin only, never loaded on the front end. */
+
+.sv-panel .components-base-control { margin-bottom: 16px; }
+.sv-panel .components-notice { margin: 8px 0 0; font-size: 12px; }
+
+.sv-field { margin-bottom: 20px; }
+.sv-field__label {
+  display: block; margin-bottom: 8px;
+  font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em;
+  color: #1e1e1e;
+}
+.sv-field__row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.sv-field__file {
+  margin: 8px 0 0; font-size: 12px; color: #1e1e1e;
+  word-break: break-all;
+}
+.sv-field__help { margin: 6px 0 0; font-size: 12px; color: #757575; }
+
+/* term screens */
+.sv-picked { display: inline-block; margin-left: 8px; font-size: 12px; color: #50575e; }
+
+/* the rank box on the Videos list */
+.column-sv_order { width: 92px; }
+input.sv-rank { width: 58px; }
+.sv-rank-note { display: block; margin-top: 3px; font-size: 11px; min-height: 14px; color: #646970; }
+.sv-rank-note.is-ok { color: #14683f; }
+.sv-rank-note.is-bad { color: #b32d2e; }

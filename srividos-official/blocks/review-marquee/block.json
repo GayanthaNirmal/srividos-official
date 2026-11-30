@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/review-marquee",
+	"title": "Review marquee",
+	"category": "sri-videos",
+	"icon": "controls-repeat",
+	"description": "Reviews sliding past in a continuous row. Drop it on any page.",
+	"keywords": [ "reviews", "testimonials", "marquee", "slider", "scroll" ],
+	"textdomain": "sri-videos",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"attributes": {
+		"count":     { "type": "number",  "default": 12 },
+		"rows":      { "type": "number",  "default": 2 },
+		"speed":     { "type": "number",  "default": 46 },
+		"minRating": { "type": "number",  "default": 4 }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

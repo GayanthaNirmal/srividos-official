@@ -1,0 +1,185 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1720px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": true,
+			"customDuotone": false,
+			"palette": [
+				{ "slug": "page",    "name": "Page background", "color": "#e4e4e4" },
+				{ "slug": "surface", "name": "Surface",         "color": "#ffffff" },
+				{ "slug": "tile",    "name": "Tile",            "color": "#f1f1f1" },
+				{ "slug": "tile-2",  "name": "Tile deep",       "color": "#ebebeb" },
+				{ "slug": "ink",     "name": "Ink",             "color": "#101010" },
+				{ "slug": "ink-2",   "name": "Ink soft",        "color": "#4a4a4a" },
+				{ "slug": "muted",   "name": "Muted",           "color": "#8a8a8a" },
+				{ "slug": "line",    "name": "Hairline",        "color": "#e6e6e6" },
+				{ "slug": "accent",  "name": "Accent",          "color": "#d63b2f" },
+				{ "slug": "ok",      "name": "Success",         "color": "#1d7a4c" },
+				{ "slug": "invert",  "name": "Inverted",        "color": "#111111" },
+				{ "slug": "white",   "name": "White",           "color": "#ffffff" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"customFontSize": true,
+			"lineHeight": true,
+			"dropCap": false,
+			"fontFamilies": [
+				{
+					"slug": "display",
+					"name": "Neue Montreal",
+					"fontFamily": "\"Neue Montreal\", \"Inter\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Neue Montreal",
+							"fontWeight": "300",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/neuemontreal-light.otf" ]
+						},
+						{
+							"fontFamily": "Neue Montreal",
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/neuemontreal-regular.otf" ]
+						},
+						{
+							"fontFamily": "Neue Montreal",
+							"fontWeight": "500",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/neuemontreal-medium.otf" ]
+						},
+						{
+							"fontFamily": "Neue Montreal",
+							"fontWeight": "700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/neuemontreal-bold.otf" ]
+						}
+					]
+				},
+				{
+					"slug": "body",
+					"name": "Inter",
+					"fontFamily": "\"Inter\", \"Neue Montreal\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Inter",
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/Inter-Variable.ttf" ]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "tiny",    "name": "Tiny",    "size": "11px" },
+				{ "slug": "small",   "name": "Small",   "size": "12.5px" },
+				{ "slug": "medium",  "name": "Medium",  "size": "15px" },
+				{ "slug": "large",   "name": "Large",   "size": "clamp(20px, 2.2vw, 26px)" },
+				{ "slug": "x-large", "name": "Section", "size": "clamp(24px, 2.6vw, 31px)" },
+				{ "slug": "display", "name": "Display", "size": "clamp(38px, 6vw, 68px)" }
+			]
+		},
+		"spacing": {
+			"units": [ "px", "rem", "%", "vw", "vh" ],
+			"padding": true,
+			"margin": true,
+			"blockGap": true,
+			"spacingSizes": [
+				{ "slug": "20", "name": "Tight",   "size": "10px" },
+				{ "slug": "30", "name": "Small",   "size": "18px" },
+				{ "slug": "40", "name": "Regular", "size": "34px" },
+				{ "slug": "50", "name": "Large",   "size": "60px" },
+				{ "slug": "60", "name": "Section", "size": "clamp(16px, 3.2vw, 64px)" }
+			]
+		},
+		"border": { "color": true, "radius": true, "style": true, "width": true },
+		"custom": {
+			"gutter": "10px",
+			"radius": {
+				"shell": "20px",
+				"card": "10px",
+				"tile": "12px"
+			},
+			"pad": "clamp(16px, 3.2vw, 64px)"
+		},
+		"blocks": {
+			"core/button": {
+				"border": { "radius": true }
+			}
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--page)",
+			"text": "var(--wp--preset--color--ink)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--body)",
+			"fontSize": "var(--wp--preset--font-size--medium)",
+			"lineHeight": "1.55"
+		},
+		"spacing": {
+			"padding": { "top": "0", "right": "0", "bottom": "0", "left": "0" },
+			"blockGap": "0"
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "inherit" },
+				"typography": { "textDecoration": "none" },
+				":hover": { "typography": { "textDecoration": "none" } }
+			},
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--display)",
+					"fontWeight": "500",
+					"letterSpacing": "-0.02em"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--invert)",
+					"text": "var(--wp--preset--color--white)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--display)",
+					"fontSize": "13px",
+					"fontWeight": "500"
+				},
+				"border": { "radius": "999px" },
+				"spacing": { "padding": { "top": "12px", "bottom": "12px", "left": "34px", "right": "34px" } }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Header", "area": "header" },
+		{ "name": "footer", "title": "Footer", "area": "footer" }
+	],
+	"customTemplates": [
+		{
+			"name": "page-wide",
+			"title": "Full width page",
+			"postTypes": [ "page" ]
+		},
+		{
+			"name": "page-plain",
+			"title": "Plain page (no hero)",
+			"postTypes": [ "page" ]
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/lesson-grid",
+	"title": "Video grid",
+	"category": "sri-videos",
+	"icon": "grid-view",
+	"description": "A grid of videos. Newest first by default, or narrowed to one subject.",
+	"keywords": [ "video", "lesson", "grid", "cards" ],
+	"textdomain": "sri-videos",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": { "margin": true, "padding": true },
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"count":     { "type": "number",  "default": 8 },
+		"columns":   { "type": "number",  "default": 4 },
+		"subject":   { "type": "string",  "default": "" },
+		"orderBy":   { "type": "string",  "default": "date" },
+		"freeOnly":  { "type": "boolean", "default": false },
+		"slider":    { "type": "boolean", "default": false },
+		"showAll":   { "type": "boolean", "default": false },
+		"allLabel":  { "type": "string",  "default": "See all videos" }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,2259 @@
+# Copyright (C) 2026 Sri-Videos Studio
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sri-Videos Official 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/sri-videos\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-29T05:23:54+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: sri-videos\n"
+
+#: assets/js/blocks.js:44
+msgid "All subjects"
+msgstr ""
+
+#: assets/js/blocks.js:76
+msgid "Nothing to show yet"
+msgstr ""
+
+#: assets/js/blocks.js:77
+msgid "This block fills itself once there are videos to list."
+msgstr ""
+
+#: assets/js/blocks.js:95
+msgid "Which videos"
+msgstr ""
+
+#: assets/js/blocks.js:97 assets/js/blocks.js:458 assets/js/blocks.js:492
+msgid "How many"
+msgstr ""
+
+#: assets/js/blocks.js:104 assets/js/blocks.js:292
+msgid "Subject"
+msgstr ""
+
+#: assets/js/blocks.js:110
+msgid "Order by"
+msgstr ""
+
+#: assets/js/blocks.js:113
+msgid "Newest first"
+msgstr ""
+
+#: assets/js/blocks.js:114
+msgid "Title A–Z"
+msgstr ""
+
+#: assets/js/blocks.js:115
+msgid "Manual order"
+msgstr ""
+
+#: assets/js/blocks.js:116
+msgid "Random"
+msgstr ""
+
+#: assets/js/blocks.js:121
+msgid "Free videos only"
+msgstr ""
+
+#: assets/js/blocks.js:128
+msgid "Layout"
+msgstr ""
+
+#: assets/js/blocks.js:130 assets/js/blocks.js:465 assets/js/blocks.js:499
+msgid "Columns"
+msgstr ""
+
+#: assets/js/blocks.js:150
+msgid "Tiles"
+msgstr ""
+
+#: assets/js/blocks.js:152
+msgid "How many subjects"
+msgstr ""
+
+#: assets/js/blocks.js:159
+msgid "Hide subjects with no videos"
+msgstr ""
+
+#: assets/js/blocks.js:164
+msgid "Button on featured tiles"
+msgstr ""
+
+#: assets/js/blocks.js:182 inc/settings.php:93
+msgid "Price"
+msgstr ""
+
+#: assets/js/blocks.js:184
+msgid "Show"
+msgstr ""
+
+#: assets/js/blocks.js:187
+msgid "Current price"
+msgstr ""
+
+#: assets/js/blocks.js:188
+msgid "Old price, struck through"
+msgstr ""
+
+#: assets/js/blocks.js:189
+msgid "How much is saved"
+msgstr ""
+
+#: assets/js/blocks.js:195
+msgid "Add the old price beside it"
+msgstr ""
+
+#: assets/js/blocks.js:201
+msgid "Where is this set?"
+msgstr ""
+
+#: assets/js/blocks.js:202
+msgid "Videos → Settings"
+msgstr ""
+
+#: assets/js/blocks.js:221
+msgid "Unlock overlay"
+msgstr ""
+
+#: assets/js/blocks.js:223
+msgid "Overlay heading"
+msgstr ""
+
+#: assets/js/blocks.js:228
+msgid "Overlay text"
+msgstr ""
+
+#: assets/js/blocks.js:229
+msgid "%1$s becomes the preview length, %2$s the full duration."
+msgstr ""
+
+#: assets/js/blocks.js:235 assets/js/blocks.js:368
+msgid "Unlock button"
+msgstr ""
+
+#: assets/js/blocks.js:240
+msgid "Replay button"
+msgstr ""
+
+#: assets/js/blocks.js:247
+msgid "Line under the player"
+msgstr ""
+
+#: assets/js/blocks.js:249
+msgid "Show this line at all"
+msgstr ""
+
+#: assets/js/blocks.js:254
+msgid "When it was added"
+msgstr ""
+
+#: assets/js/blocks.js:259
+msgid "Teacher name"
+msgstr ""
+
+#: assets/js/blocks.js:264
+msgid "Your own lines"
+msgstr ""
+
+#: assets/js/blocks.js:265
+msgid "One per line, for example \"Note PDF included\" or \"HD 1080p\"."
+msgstr ""
+
+#: assets/js/blocks.js:290
+msgid "Which tags"
+msgstr ""
+
+#: assets/js/blocks.js:297 assets/js/editor.js:206 inc/meta.php:61
+msgid "Class label"
+msgstr ""
+
+#: assets/js/blocks.js:302 assets/js/editor.js:214 inc/admin.php:195 inc/meta.php:49
+msgid "Duration"
+msgstr ""
+
+#: assets/js/blocks.js:307 inc/admin.php:194 inc/meta.php:25
+msgid "Access"
+msgstr ""
+
+#: assets/js/blocks.js:314
+msgid "Access wording"
+msgstr ""
+
+#: assets/js/blocks.js:316
+msgid "Free video"
+msgstr ""
+
+#: assets/js/blocks.js:321
+msgid "Paid, still locked"
+msgstr ""
+
+#: assets/js/blocks.js:326
+msgid "Paid, already unlocked"
+msgstr ""
+
+#: assets/js/blocks.js:344
+msgid "List"
+msgstr ""
+
+#: assets/js/blocks.js:346
+msgid "Heading above the list"
+msgstr ""
+
+#: assets/js/blocks.js:347
+msgid "Leave empty for no heading. The lines themselves are written on each video."
+msgstr ""
+
+#: assets/js/blocks.js:366
+msgid "Buttons"
+msgstr ""
+
+#: assets/js/blocks.js:373
+msgid "Play button"
+msgstr ""
+
+#: assets/js/blocks.js:378
+msgid "Preview button"
+msgstr ""
+
+#: assets/js/blocks.js:385 assets/js/blocks.js:580
+msgid "Wording"
+msgstr ""
+
+#: assets/js/blocks.js:387
+msgid "Under the teacher name"
+msgstr ""
+
+#: assets/js/blocks.js:392
+msgid "Note — paid, still locked"
+msgstr ""
+
+#: assets/js/blocks.js:393
+msgid "%s becomes how many videos the library holds."
+msgstr ""
+
+#: assets/js/blocks.js:399
+msgid "Note — free video"
+msgstr ""
+
+#: assets/js/blocks.js:405
+msgid "Note — already unlocked"
+msgstr ""
+
+#: assets/js/blocks.js:411
+msgid "Green unlocked banner"
+msgstr ""
+
+#: assets/js/blocks.js:418 inc/settings.php:153
+msgid "What is included"
+msgstr ""
+
+#: assets/js/blocks.js:420
+msgid "One line per point"
+msgstr ""
+
+#: assets/js/blocks.js:445
+msgid "More videos"
+msgstr ""
+
+#: assets/js/blocks.js:447 assets/js/blocks.js:582
+msgid "Heading"
+msgstr ""
+
+#: assets/js/blocks.js:448
+msgid "The subject name is added after this."
+msgstr ""
+
+#: assets/js/blocks.js:453
+msgid "Small note beside it"
+msgstr ""
+
+#: assets/js/blocks.js:472
+msgid "Show the \"All videos\" link"
+msgstr ""
+
+#: assets/js/blocks.js:490 inc/demo-import.php:193 inc/reviews.php:37 inc/reviews.php:38 inc/upgrade.php:82
+msgid "Reviews"
+msgstr ""
+
+#: assets/js/blocks.js:506 assets/js/blocks.js:558
+msgid "Only show"
+msgstr ""
+
+#: assets/js/blocks.js:509 assets/js/blocks.js:561
+msgid "Every review"
+msgstr ""
+
+#: assets/js/blocks.js:510
+msgid "3 stars and up"
+msgstr ""
+
+#: assets/js/blocks.js:511 assets/js/blocks.js:562
+msgid "4 stars and up"
+msgstr ""
+
+#: assets/js/blocks.js:512 assets/js/blocks.js:563
+msgid "5 stars only"
+msgstr ""
+
+#: assets/js/blocks.js:517
+msgid "Show where it came from"
+msgstr ""
+
+#: assets/js/blocks.js:534
+msgid "Marquee"
+msgstr ""
+
+#: assets/js/blocks.js:536
+msgid "How many reviews"
+msgstr ""
+
+#: assets/js/blocks.js:543
+msgid "Rows"
+msgstr ""
+
+#: assets/js/blocks.js:550
+msgid "Seconds for one pass"
+msgstr ""
+
+#: assets/js/blocks.js:551
+msgid "Higher is slower."
+msgstr ""
+
+#: assets/js/blocks.js:587
+msgid "Text under the heading"
+msgstr ""
+
+#: assets/js/blocks.js:593
+msgid "Button"
+msgstr ""
+
+#: assets/js/blocks.js:617
+msgid "Starting time"
+msgstr ""
+
+#: assets/js/blocks.js:619
+msgid "Minutes"
+msgstr ""
+
+#: assets/js/blocks.js:626
+msgid "Seconds"
+msgstr ""
+
+#: assets/js/blocks.js:648
+msgid "Search button"
+msgstr ""
+
+#: assets/js/blocks.js:650
+msgid "Label"
+msgstr ""
+
+#: assets/js/blocks.js:655
+msgid "Show the label beside the icon"
+msgstr ""
+
+#: assets/js/editor.js:78 inc/admin.php:71 inc/assets.php:260
+msgid "Replace video"
+msgstr ""
+
+#: assets/js/editor.js:78 inc/admin.php:29 inc/admin.php:71 inc/assets.php:259
+msgid "Choose video"
+msgstr ""
+
+#: assets/js/editor.js:90
+msgid "Remove"
+msgstr ""
+
+#: assets/js/editor.js:98
+msgid "Attachment #"
+msgstr ""
+
+#: assets/js/editor.js:138
+msgid "Access & price"
+msgstr ""
+
+#: assets/js/editor.js:142
+msgid "Who can watch this video?"
+msgstr ""
+
+#: assets/js/editor.js:145
+msgid "Free — anyone can watch it all"
+msgstr ""
+
+#: assets/js/editor.js:146
+msgid "Paid — preview only until unlocked"
+msgstr ""
+
+#: assets/js/editor.js:155
+msgid "There is one price for the whole library, set under Videos → Settings. A paid video needs no price of its own."
+msgstr ""
+
+#: assets/js/editor.js:162
+msgid "Video files"
+msgstr ""
+
+#: assets/js/editor.js:166
+msgid "Full class"
+msgstr ""
+
+#: assets/js/editor.js:167
+msgid "The complete video. Only sent to the browser once the viewer has access."
+msgstr ""
+
+#: assets/js/editor.js:174 inc/settings.php:113
+msgid "Free preview"
+msgstr ""
+
+#: assets/js/editor.js:175
+msgid "A short cut of the class. Leave empty to preview the first seconds of the full file."
+msgstr ""
+
+#: assets/js/editor.js:182
+msgid "Or an external video URL"
+msgstr ""
+
+#: assets/js/editor.js:183
+msgid "Used when the file is hosted elsewhere, for example Bunny Stream."
+msgstr ""
+
+#: assets/js/editor.js:194
+msgid "Class details"
+msgstr ""
+
+#: assets/js/editor.js:198 inc/admin.php:196 inc/meta.php:55
+msgid "Teacher"
+msgstr ""
+
+#: assets/js/editor.js:199 inc/demo-data.php:94 inc/demo-data.php:162 inc/demo-data.php:298
+msgid "Nuwan Perera Sir"
+msgstr ""
+
+#: assets/js/editor.js:207 inc/demo-data.php:95
+msgid "Theory Class 04"
+msgstr ""
+
+#: assets/js/editor.js:216
+msgid "Shown on the card and next to the player."
+msgstr ""
+
+#: assets/js/editor.js:223 inc/meta.php:67
+msgid "Badge"
+msgstr ""
+
+#: assets/js/editor.js:224 inc/demo-data.php:96 inc/demo-data.php:181
+msgid "New"
+msgstr ""
+
+#: assets/js/editor.js:225
+msgid "Small tag on the card corner. Leave empty for none."
+msgstr ""
+
+#: assets/js/editor.js:232 inc/meta.php:123
+msgid "What this class covers"
+msgstr ""
+
+#: assets/js/editor.js:233
+msgid "One point per line. Shown as a ticked list under the player."
+msgstr ""
+
+#: assets/js/editor.js:279 inc/reviews.php:480
+msgid "Review"
+msgstr ""
+
+#: assets/js/editor.js:283 inc/reviews.php:74
+msgid "Star rating"
+msgstr ""
+
+#: assets/js/editor.js:297 inc/reviews.php:86
+msgid "Under the name"
+msgstr ""
+
+#: assets/js/editor.js:298
+msgid "A/L 2026 · Physics"
+msgstr ""
+
+#: assets/js/editor.js:299
+msgid "Optional second line beside the name."
+msgstr ""
+
+#: assets/js/editor.js:306 inc/reviews.php:80
+msgid "Where it came from"
+msgstr ""
+
+#: assets/js/editor.js:307
+msgid "Website, WhatsApp, Facebook…"
+msgstr ""
+
+#: assets/js/editor.js:316
+msgid "The title is the reviewer name and the body is what they wrote."
+msgstr ""
+
+#: blocks/keypoints/render.php:26
+msgid "Add lines in the \"What this class covers\" box to fill this list."
+msgstr ""
+
+#: blocks/lesson-grid/render.php:53
+msgid "No videos published yet. Add one under Videos → Add Video."
+msgstr ""
+
+#: blocks/menu-toggle/render.php:14
+msgid "Open menu"
+msgstr ""
+
+#: blocks/player/render.php:33
+msgid "No video file on this post yet. Add one in the Video files panel."
+msgstr ""
+
+#: blocks/player/render.php:65
+msgid "Free preview - %ss"
+msgstr ""
+
+#: blocks/player/render.php:87
+msgid "full"
+msgstr ""
+
+#: blocks/player/render.php:124
+msgid "Added %s ago"
+msgstr ""
+
+#: blocks/related/render.php:90
+msgid "All videos"
+msgstr ""
+
+#: blocks/review-form/render.php:26
+msgid "Your rating"
+msgstr ""
+
+#: blocks/review-form/render.php:47
+msgid "Your name"
+msgstr ""
+
+#: blocks/review-form/render.php:49
+msgid "Please add your name"
+msgstr ""
+
+#: blocks/review-form/render.php:53
+msgid "Your review"
+msgstr ""
+
+#: blocks/review-form/render.php:55
+msgid "Please write a few words"
+msgstr ""
+
+#: blocks/review-form/render.php:37
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/review-grid/render.php:17
+msgid "No approved reviews yet. Add one under Videos → Reviews."
+msgstr ""
+
+#: blocks/review-marquee/render.php:22
+msgid "The marquee needs at least two approved reviews."
+msgstr ""
+
+#: blocks/subject-grid/render.php:31
+msgid "No subjects yet. Add one under Videos → Subjects, or type a subject while writing a video."
+msgstr ""
+
+#: blocks/subject-grid/render.php:92
+msgid "%s video"
+msgid_plural "%s videos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/theme-toggle/render.php:13 inc/assets.php:171
+msgid "Switch to dark mode"
+msgstr ""
+
+#: blocks/theme-toggle/render.php:14
+msgid "Light / dark mode"
+msgstr ""
+
+#: blocks/video-meta/render.php:81 inc/admin.php:227 inc/blocks.php:126
+msgid "Free"
+msgstr ""
+
+#: blocks/video-meta/render.php:81 inc/blocks.php:136
+msgid "Unlocked"
+msgstr ""
+
+#: blocks/video-meta/render.php:127
+msgid "Play from the start"
+msgstr ""
+
+#: inc/access.php:41
+msgid "Unlimited re-watch until the term ends"
+msgstr ""
+
+#: inc/access.php:42
+msgid "Works on phone, tablet and laptop"
+msgstr ""
+
+#: inc/access.php:43
+msgid "Every video in every subject included"
+msgstr ""
+
+#: inc/access.php:44
+msgid "New classes added the same day"
+msgstr ""
+
+#: inc/admin.php:26 inc/admin.php:67 inc/admin.php:139 inc/meta.php:177
+msgid "Tile video"
+msgstr ""
+
+#: inc/admin.php:32 inc/admin.php:74 inc/meta.php:178
+msgid "The short clip that plays behind this subject on the home page."
+msgstr ""
+
+#: inc/admin.php:36 inc/admin.php:79 inc/meta.php:184
+msgid "Tile text"
+msgstr ""
+
+#: inc/admin.php:38 inc/admin.php:82 inc/meta.php:185
+msgid "One line shown on the featured tile. Leave empty for a plain tile."
+msgstr ""
+
+#: inc/admin.php:44 inc/admin.php:87 inc/meta.php:191
+msgid "Featured tile"
+msgstr ""
+
+#: inc/admin.php:46 inc/meta.php:192
+msgid "Featured subjects get the larger tile with a button."
+msgstr ""
+
+#: inc/admin.php:91
+msgid "Show this subject on the larger tile with a button"
+msgstr ""
+
+#: inc/admin.php:140
+msgid "Featured"
+msgstr ""
+
+#: inc/admin.php:160
+msgid "Not set"
+msgstr ""
+
+#: inc/admin.php:188
+msgid "Thumbnail"
+msgstr ""
+
+#: inc/admin.php:227
+msgid "Paid"
+msgstr ""
+
+#: inc/admin.php:270
+msgid "Filter by access"
+msgstr ""
+
+#: inc/admin.php:272
+msgid "All access levels"
+msgstr ""
+
+#: inc/admin.php:273
+msgid "Free only"
+msgstr ""
+
+#: inc/admin.php:274
+msgid "Paid only"
+msgstr ""
+
+#: inc/age-gate.php:59
+msgid "Notice to Users"
+msgstr ""
+
+#: inc/age-gate.php:62
+msgid "This website contains age-restricted materials including nudity and explicit depictions of sexual activity. By entering, you affirm that you are at least 18 years of age or the age of majority in the jurisdiction you are accessing the website from and you consent to viewing sexually explicit content."
+msgstr ""
+
+#: inc/age-gate.php:69
+msgid "Yes, I am 18 or older"
+msgstr ""
+
+#: inc/age-gate.php:70
+msgid "No, I am under 18"
+msgstr ""
+
+#: inc/age-gate.php:72
+msgid "Your answer is remembered on this device only."
+msgstr ""
+
+#: inc/assets.php:94 inc/settings.php:133
+msgid "Card payment"
+msgstr ""
+
+#: inc/assets.php:94
+msgid "Visa, Mastercard or Amex"
+msgstr ""
+
+#: inc/assets.php:95 inc/settings.php:134
+msgid "eZ Cash / mCash"
+msgstr ""
+
+#: inc/assets.php:95
+msgid "Pay from your mobile reload balance"
+msgstr ""
+
+#: inc/assets.php:96 inc/settings.php:135
+msgid "Bank deposit"
+msgstr ""
+
+#: inc/assets.php:96
+msgid "Deposit and upload the slip"
+msgstr ""
+
+#: inc/assets.php:125
+msgid "Unlock all videos"
+msgstr ""
+
+#: inc/assets.php:126
+msgid "One payment opens every video in every subject."
+msgstr ""
+
+#: inc/assets.php:127
+msgid "All Access"
+msgstr ""
+
+#: inc/assets.php:128
+msgid "videos"
+msgstr ""
+
+#: inc/assets.php:129
+msgid "New term discount"
+msgstr ""
+
+#: inc/assets.php:130
+msgid "Total amount"
+msgstr ""
+
+#: inc/assets.php:131
+msgid "Confirm & unlock"
+msgstr ""
+
+#: inc/assets.php:132
+msgid "Confirm payment"
+msgstr ""
+
+#: inc/assets.php:133
+msgid "Payment details"
+msgstr ""
+
+#: inc/assets.php:134
+msgid "Card number *"
+msgstr ""
+
+#: inc/assets.php:135
+msgid "Cardholder name *"
+msgstr ""
+
+#: inc/assets.php:136
+msgid "Name on the card"
+msgstr ""
+
+#: inc/assets.php:137
+msgid "Expiry *"
+msgstr ""
+
+#: inc/assets.php:138
+msgid "Month"
+msgstr ""
+
+#: inc/assets.php:139
+msgid "Year"
+msgstr ""
+
+#: inc/assets.php:140
+msgid "Required"
+msgstr ""
+
+#: inc/assets.php:141
+msgid "Change payment method"
+msgstr ""
+
+#: inc/assets.php:142
+msgid "Use the card the institute gave you. Nothing is charged here."
+msgstr ""
+
+#: inc/assets.php:143
+msgid "No real payment is taken."
+msgstr ""
+
+#: inc/assets.php:144
+msgid "Please choose card payment to continue."
+msgstr ""
+
+#: inc/assets.php:145
+msgid "temporarily not available. Please use card payment."
+msgstr ""
+
+#: inc/assets.php:146
+msgid "Unavailable"
+msgstr ""
+
+#: inc/assets.php:147
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: inc/assets.php:148
+msgid "Processing payment..."
+msgstr ""
+
+#: inc/assets.php:149
+msgid "Try again"
+msgstr ""
+
+#: inc/assets.php:150
+msgid "Card declined - this card is invalid."
+msgstr ""
+
+#: inc/assets.php:151
+msgid "The payment was not authorised. Check the card and try again."
+msgstr ""
+
+#: inc/assets.php:152
+msgid "Payment failed - card invalid"
+msgstr ""
+
+#: inc/assets.php:153
+msgid "All videos unlocked"
+msgstr ""
+
+#: inc/assets.php:154
+msgid "Every video on the site is now open on your account."
+msgstr ""
+
+#: inc/assets.php:155
+msgid "paid"
+msgstr ""
+
+#: inc/assets.php:156
+msgid "card ending"
+msgstr ""
+
+#: inc/assets.php:157
+msgid "Start watching"
+msgstr ""
+
+#: inc/assets.php:158
+msgid "Enter a card number"
+msgstr ""
+
+#: inc/assets.php:159
+msgid "Enter the name on the card"
+msgstr ""
+
+#: inc/assets.php:160
+msgid "3 - 4 digits"
+msgstr ""
+
+#: inc/assets.php:164
+msgid "Search a video, subject or teacher…"
+msgstr ""
+
+#: inc/assets.php:165
+msgid "No video matches that search."
+msgstr ""
+
+#: inc/assets.php:166
+msgid "Search is unavailable right now."
+msgstr ""
+
+#: inc/assets.php:167
+msgid "Downloading class videos is not allowed"
+msgstr ""
+
+#: inc/assets.php:168
+msgid "Free preview - %s left"
+msgstr ""
+
+#: inc/assets.php:169
+msgid "Saved to your list"
+msgstr ""
+
+#: inc/assets.php:170
+msgid "Removed from your list"
+msgstr ""
+
+#: inc/assets.php:172
+msgid "Switch to light mode"
+msgstr ""
+
+#: inc/assets.php:173
+msgid "Sorry, you cannot enter"
+msgstr ""
+
+#: inc/assets.php:174
+msgid "You must be at least 18 years of age, or the age of majority in the jurisdiction you are accessing this website from, to view this content. Please close this page."
+msgstr ""
+
+#: inc/assets.php:175
+msgid "Checkout is not set up yet."
+msgstr ""
+
+#: inc/assets.php:176
+msgid "Please add your name and a few words."
+msgstr ""
+
+#: inc/assets.php:177
+msgid "Sending…"
+msgstr ""
+
+#: inc/assets.php:178
+msgid "Could not send that. Please try again."
+msgstr ""
+
+#: inc/assets.php:257
+msgid "Choose a tile video"
+msgstr ""
+
+#: inc/assets.php:258
+msgid "Use this video"
+msgstr ""
+
+#: inc/blocks.php:134
+msgid "Free to watch"
+msgstr ""
+
+#: inc/blocks.php:161
+msgid "Save this video"
+msgstr ""
+
+#: inc/blocks.php:175
+msgid "Watch now"
+msgstr ""
+
+#: inc/blocks.php:175
+msgid "Unlock to watch"
+msgstr ""
+
+#: inc/checkout.php:54
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+
+#: inc/checkout.php:86
+msgid "Please check the card number and CVC."
+msgstr ""
+
+#: inc/checkout.php:134
+msgid "Card declined - this card is invalid. The bank did not authorise the payment. Check the card and try again, or use a different card."
+msgstr ""
+
+#: inc/checkout.php:144
+msgid "Payment approved. Every video is now unlocked on your account."
+msgstr ""
+
+#: inc/demo-data.php:41
+msgid "Combined Maths"
+msgstr ""
+
+#: inc/demo-data.php:42
+msgid "Pure and applied theory, revision and full paper classes."
+msgstr ""
+
+#: inc/demo-data.php:48
+msgid "Physics"
+msgstr ""
+
+#: inc/demo-data.php:49
+msgid "Mechanics to modern physics, unit by unit."
+msgstr ""
+
+#: inc/demo-data.php:55
+msgid "Chemistry"
+msgstr ""
+
+#: inc/demo-data.php:56
+msgid "Organic, physical and inorganic theory."
+msgstr ""
+
+#: inc/demo-data.php:62
+msgid "Biology"
+msgstr ""
+
+#: inc/demo-data.php:63
+msgid "Full syllabus with past paper discussions."
+msgstr ""
+
+#: inc/demo-data.php:69
+msgid "ICT"
+msgstr ""
+
+#: inc/demo-data.php:70
+msgid "Programming, databases and networking."
+msgstr ""
+
+#: inc/demo-data.php:76
+msgid "Accounting"
+msgstr ""
+
+#: inc/demo-data.php:77
+msgid "Accounts, costing and business studies."
+msgstr ""
+
+#: inc/demo-data.php:92
+msgid "Differentiation - Part 01"
+msgstr ""
+
+#: inc/demo-data.php:100
+msgid "First derivative principles, standard results and the chain rule, worked the way they are asked in the paper."
+msgstr ""
+
+#: inc/demo-data.php:102
+msgid "Derivative from first principles - 6 worked examples"
+msgstr ""
+
+#: inc/demo-data.php:103
+msgid "Chain, product and quotient rules with paper-style sums"
+msgstr ""
+
+#: inc/demo-data.php:104
+msgid "Past paper questions discussed at the end"
+msgstr ""
+
+#: inc/demo-data.php:105
+msgid "Downloadable note PDF attached with the lesson"
+msgstr ""
+
+#: inc/demo-data.php:109
+msgid "Projectile Motion"
+msgstr ""
+
+#: inc/demo-data.php:111 inc/demo-data.php:213 inc/demo-data.php:315
+msgid "Kasun Silva Sir"
+msgstr ""
+
+#: inc/demo-data.php:112
+msgid "Theory Class 09"
+msgstr ""
+
+#: inc/demo-data.php:117
+msgid "Horizontal and inclined projection, range and maximum height, plus the shortcuts that save time in the paper."
+msgstr ""
+
+#: inc/demo-data.php:119
+msgid "Horizontal, angular and inclined-plane projection"
+msgstr ""
+
+#: inc/demo-data.php:120
+msgid "Range, time of flight and maximum height derivations"
+msgstr ""
+
+#: inc/demo-data.php:121
+msgid "12 shortcuts for the theory paper"
+msgstr ""
+
+#: inc/demo-data.php:122
+msgid "Structured essay question fully worked out"
+msgstr ""
+
+#: inc/demo-data.php:126
+msgid "Organic Chemistry - Alkenes"
+msgstr ""
+
+#: inc/demo-data.php:128 inc/demo-data.php:230
+msgid "Ruwan Jayasinghe Sir"
+msgstr ""
+
+#: inc/demo-data.php:129
+msgid "Theory Class 11"
+msgstr ""
+
+#: inc/demo-data.php:130 inc/demo-data.php:266
+msgid "Popular"
+msgstr ""
+
+#: inc/demo-data.php:134
+msgid "Every alkene reaction in the syllabus in one class, with the reaction map to memorise before the paper."
+msgstr ""
+
+#: inc/demo-data.php:136
+msgid "Full alkene reaction map on one page"
+msgstr ""
+
+#: inc/demo-data.php:137
+msgid "Markovnikov and anti-Markovnikov addition"
+msgstr ""
+
+#: inc/demo-data.php:138
+msgid "Mechanism drawing, step by step"
+msgstr ""
+
+#: inc/demo-data.php:139
+msgid "Common mistakes marked in past answer scripts"
+msgstr ""
+
+#: inc/demo-data.php:143
+msgid "Genetics - Mendel Laws"
+msgstr ""
+
+#: inc/demo-data.php:145 inc/demo-data.php:247
+msgid "Chamari Fernando Miss"
+msgstr ""
+
+#: inc/demo-data.php:146
+msgid "Theory Class 06"
+msgstr ""
+
+#: inc/demo-data.php:151
+msgid "Monohybrid and dihybrid crosses from zero, with a method that keeps the working easy to mark."
+msgstr ""
+
+#: inc/demo-data.php:153
+msgid "Monohybrid and dihybrid crosses from zero"
+msgstr ""
+
+#: inc/demo-data.php:154
+msgid "Punnett square shortcut method"
+msgstr ""
+
+#: inc/demo-data.php:155
+msgid "Test cross and back cross problems"
+msgstr ""
+
+#: inc/demo-data.php:156
+msgid "Recent essay questions discussed"
+msgstr ""
+
+#: inc/demo-data.php:160
+msgid "Revision Paper 12 - Full Discussion"
+msgstr ""
+
+#: inc/demo-data.php:163
+msgid "Paper Class 12"
+msgstr ""
+
+#: inc/demo-data.php:164
+msgid "Paper Class"
+msgstr ""
+
+#: inc/demo-data.php:168
+msgid "The complete discussion of Revision Paper 12, with marking scheme notes so you know where the marks fall."
+msgstr ""
+
+#: inc/demo-data.php:170
+msgid "All questions answered with reasoning"
+msgstr ""
+
+#: inc/demo-data.php:171
+msgid "Structured questions with the marking scheme"
+msgstr ""
+
+#: inc/demo-data.php:172
+msgid "Both essay questions worked on the board"
+msgstr ""
+
+#: inc/demo-data.php:173
+msgid "Paper PDF included with the class"
+msgstr ""
+
+#: inc/demo-data.php:177
+msgid "Database Normalization"
+msgstr ""
+
+#: inc/demo-data.php:179 inc/demo-data.php:264
+msgid "Sahan Bandara Sir"
+msgstr ""
+
+#: inc/demo-data.php:180
+msgid "Theory Class 08"
+msgstr ""
+
+#: inc/demo-data.php:185
+msgid "One messy table walked through 1NF, 2NF and 3NF together, exactly like the question that comes every year."
+msgstr ""
+
+#: inc/demo-data.php:187
+msgid "1NF, 2NF and 3NF on a single worked table"
+msgstr ""
+
+#: inc/demo-data.php:188
+msgid "Partial and transitive dependency spotted quickly"
+msgstr ""
+
+#: inc/demo-data.php:189
+msgid "ER diagram to table conversion"
+msgstr ""
+
+#: inc/demo-data.php:190
+msgid "Past paper normalization question solved"
+msgstr ""
+
+#: inc/demo-data.php:194
+msgid "Manufacturing Accounts"
+msgstr ""
+
+#: inc/demo-data.php:196 inc/demo-data.php:281
+msgid "Dilan Weerasooriya Sir"
+msgstr ""
+
+#: inc/demo-data.php:197
+msgid "Theory Class 07"
+msgstr ""
+
+#: inc/demo-data.php:202
+msgid "Prime cost to cost of goods manufactured line by line, then a full account from raw trial balance figures."
+msgstr ""
+
+#: inc/demo-data.php:204
+msgid "Prime cost to cost of production, line by line"
+msgstr ""
+
+#: inc/demo-data.php:205
+msgid "Work in progress adjustments"
+msgstr ""
+
+#: inc/demo-data.php:206
+msgid "Full account prepared from a trial balance"
+msgstr ""
+
+#: inc/demo-data.php:207
+msgid "Answer layout that gets full presentation marks"
+msgstr ""
+
+#: inc/demo-data.php:211
+msgid "Electromagnetism - Introduction"
+msgstr ""
+
+#: inc/demo-data.php:214
+msgid "Free Sample Class"
+msgstr ""
+
+#: inc/demo-data.php:219
+msgid "A free sample class so you can see how the lessons are taught before paying for anything."
+msgstr ""
+
+#: inc/demo-data.php:221
+msgid "Magnetic field and flux from the beginning"
+msgstr ""
+
+#: inc/demo-data.php:222
+msgid "Right hand rule with three board examples"
+msgstr ""
+
+#: inc/demo-data.php:223
+msgid "No payment needed - watch the full class free"
+msgstr ""
+
+#: inc/demo-data.php:224
+msgid "Same teaching style as every paid class"
+msgstr ""
+
+#: inc/demo-data.php:228
+msgid "Mole Concept - Quick Revision"
+msgstr ""
+
+#: inc/demo-data.php:231
+msgid "Free Revision"
+msgstr ""
+
+#: inc/demo-data.php:236
+msgid "Moles, molar mass, limiting reagent and percentage yield, all in one sitting before your next paper."
+msgstr ""
+
+#: inc/demo-data.php:238
+msgid "Mole, molar mass and Avogadro number recap"
+msgstr ""
+
+#: inc/demo-data.php:239
+msgid "Limiting reagent problems solved fast"
+msgstr ""
+
+#: inc/demo-data.php:240
+msgid "Percentage yield and purity sums"
+msgstr ""
+
+#: inc/demo-data.php:241
+msgid "Free for every registered student"
+msgstr ""
+
+#: inc/demo-data.php:245
+msgid "Human Digestive System"
+msgstr ""
+
+#: inc/demo-data.php:248
+msgid "Theory Class 14"
+msgstr ""
+
+#: inc/demo-data.php:253
+msgid "The whole digestive system with labelled diagrams drawn live, plus the enzyme table to memorise."
+msgstr ""
+
+#: inc/demo-data.php:255
+msgid "Labelled diagrams drawn live"
+msgstr ""
+
+#: inc/demo-data.php:256
+msgid "Complete enzyme and secretion table"
+msgstr ""
+
+#: inc/demo-data.php:257
+msgid "Absorption and assimilation explained simply"
+msgstr ""
+
+#: inc/demo-data.php:258
+msgid "Structured essay question practice"
+msgstr ""
+
+#: inc/demo-data.php:262
+msgid "Python Loops and Functions"
+msgstr ""
+
+#: inc/demo-data.php:265
+msgid "Theory Class 12"
+msgstr ""
+
+#: inc/demo-data.php:270
+msgid "Loops, nested loops and user defined functions coded live from an empty editor."
+msgstr ""
+
+#: inc/demo-data.php:272
+msgid "for and while loops coded live"
+msgstr ""
+
+#: inc/demo-data.php:273
+msgid "Nested loops with pattern printing questions"
+msgstr ""
+
+#: inc/demo-data.php:274
+msgid "User defined functions and parameters"
+msgstr ""
+
+#: inc/demo-data.php:275
+msgid "Pseudocode to code conversion practice"
+msgstr ""
+
+#: inc/demo-data.php:279
+msgid "Bank Reconciliation Statement"
+msgstr ""
+
+#: inc/demo-data.php:282
+msgid "Theory Class 05"
+msgstr ""
+
+#: inc/demo-data.php:287
+msgid "Adjusted cash book and the reconciliation statement prepared together, the way the marking scheme wants."
+msgstr ""
+
+#: inc/demo-data.php:289
+msgid "Adjusted cash book prepared first"
+msgstr ""
+
+#: inc/demo-data.php:290
+msgid "Unpresented and uncredited cheques"
+msgstr ""
+
+#: inc/demo-data.php:291
+msgid "Bank errors and standing orders"
+msgstr ""
+
+#: inc/demo-data.php:292
+msgid "Complete past paper question worked out"
+msgstr ""
+
+#: inc/demo-data.php:296
+msgid "Integration by Parts"
+msgstr ""
+
+#: inc/demo-data.php:299
+msgid "Theory Class 18"
+msgstr ""
+
+#: inc/demo-data.php:304
+msgid "The selection rule, repeated integration by parts and the circular case that most students get stuck on."
+msgstr ""
+
+#: inc/demo-data.php:306
+msgid "Selection rule explained"
+msgstr ""
+
+#: inc/demo-data.php:307
+msgid "Repeated and circular integration by parts"
+msgstr ""
+
+#: inc/demo-data.php:308
+msgid "Definite integral applications"
+msgstr ""
+
+#: inc/demo-data.php:309
+msgid "Ten paper-level sums worked out"
+msgstr ""
+
+#: inc/demo-data.php:313
+msgid "Thermodynamics - Gas Laws"
+msgstr ""
+
+#: inc/demo-data.php:316
+msgid "Theory Class 16"
+msgstr ""
+
+#: inc/demo-data.php:321
+msgid "Ideal gas equation, isothermal and adiabatic processes, and the first law applied to every process type."
+msgstr ""
+
+#: inc/demo-data.php:323
+msgid "Ideal gas equation and kinetic theory"
+msgstr ""
+
+#: inc/demo-data.php:324
+msgid "Isothermal, adiabatic and isobaric processes"
+msgstr ""
+
+#: inc/demo-data.php:325
+msgid "First law applied to each process"
+msgstr ""
+
+#: inc/demo-data.php:326
+msgid "Graph questions from past papers"
+msgstr ""
+
+#: inc/demo-data.php:344
+msgid "A/L 2026 · Biology"
+msgstr ""
+
+#: inc/demo-data.php:346
+msgid "I missed two weeks of class when I was sick and caught up in three evenings. Being able to pause and rewind the hard parts is the whole reason I passed my term test."
+msgstr ""
+
+#: inc/demo-data.php:350
+msgid "A/L 2025 · Combined Maths"
+msgstr ""
+
+#: inc/demo-data.php:352
+msgid "The paper class discussions are worth it on their own. Sir works every question on the board and explains where the marks actually come from."
+msgstr ""
+
+#: inc/demo-data.php:356
+msgid "A/L 2026 · Chemistry"
+msgstr ""
+
+#: inc/demo-data.php:358
+msgid "Very clear explanations and the notes come with every class. I would like a few more revision papers, but the theory classes are excellent."
+msgstr ""
+
+#: inc/demo-data.php:362
+msgid "A/L 2025 · Physics"
+msgstr ""
+
+#: inc/demo-data.php:364
+msgid "No travelling to Colombo every weekend. I watch on my phone in the evening and rewatch the tricky units before a test."
+msgstr ""
+
+#: inc/demo-data.php:368
+msgid "A/L 2026 · ICT"
+msgstr ""
+
+#: inc/demo-data.php:370
+msgid "One payment for everything was the part that convinced my parents. My whole class ended up joining after I showed them."
+msgstr ""
+
+#: inc/demo-data.php:385
+msgid "Sir, can you please do a class on the harder past paper questions from this unit?"
+msgstr ""
+
+#: inc/demo-data.php:386
+msgid "Watched this twice. The second half finally made it click for me, thank you."
+msgstr ""
+
+#: inc/demo-data.php:387
+msgid "Is the note PDF for this class the same one given in the hall?"
+msgstr ""
+
+#: inc/demo-data.php:388
+msgid "The board work is so clear on my phone. No need to squint like in the back row."
+msgstr ""
+
+#: inc/demo-data.php:389
+msgid "Please upload the next part soon, waiting for it before the term test."
+msgstr ""
+
+#: inc/demo-data.php:390
+msgid "The worked examples at the end are the most useful part for me."
+msgstr ""
+
+#: inc/demo-data.php:406 inc/demo-import.php:678
+msgid "FAQ"
+msgstr ""
+
+#: inc/demo-data.php:407
+msgid "Answers to the questions students ask most often. Replace this text with your own."
+msgstr ""
+
+#: inc/demo-data.php:410 inc/demo-import.php:677
+msgid "How to Pay"
+msgstr ""
+
+#: inc/demo-data.php:411
+msgid "Explain here how a student pays and how long it takes for the videos to open."
+msgstr ""
+
+#: inc/demo-data.php:414
+msgid "Refund Policy"
+msgstr ""
+
+#: inc/demo-data.php:415
+msgid "Set out when a payment can be refunded and how a student asks for one."
+msgstr ""
+
+#: inc/demo-data.php:418
+msgid "Privacy"
+msgstr ""
+
+#: inc/demo-data.php:419
+msgid "Say what you collect, why you collect it and who else sees it."
+msgstr ""
+
+#: inc/demo-data.php:422
+msgid "Terms & Conditions"
+msgstr ""
+
+#: inc/demo-data.php:423
+msgid "The rules a student agrees to when they buy access. Written by you, not by a theme."
+msgstr ""
+
+#: inc/demo-import.php:254
+msgid "Demo"
+msgstr ""
+
+#: inc/demo-import.php:355
+msgid "File is not bundled with the theme."
+msgstr ""
+
+#: inc/demo-import.php:371
+msgid "Could not read the bundled file."
+msgstr ""
+
+#: inc/demo-import.php:524
+msgid "Home"
+msgstr ""
+
+#: inc/demo-import.php:675 inc/post-types.php:37
+msgid "All Videos"
+msgstr ""
+
+#: inc/demo-import.php:676 inc/post-types.php:130
+msgid "Subjects"
+msgstr ""
+
+#: inc/demo-import.php:695
+msgid "Header menu"
+msgstr ""
+
+#: inc/demo-screen.php:21 inc/demo-screen.php:22 inc/demo-screen.php:82
+msgid "Demo content"
+msgstr ""
+
+#: inc/demo-screen.php:41 inc/polish.php:200 inc/settings.php:41
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: inc/demo-screen.php:92
+msgid "Installed %1$d videos, %2$d subjects, %3$d pages, %4$d video files, %5$d reviews and %6$d comments."
+msgstr ""
+
+#: inc/demo-screen.php:101
+msgid "Demo content installed."
+msgstr ""
+
+#: inc/demo-screen.php:106
+msgid "Some items were skipped:"
+msgstr ""
+
+#: inc/demo-screen.php:116
+msgid "Demo content removed. Anything you wrote yourself was left alone."
+msgstr ""
+
+#: inc/demo-screen.php:122
+msgid "The demo fills the site with subjects, videos, the home page and the supporting pages so you can see the finished shape before writing your own. Everything it creates is marked, so removing it never touches content you added."
+msgstr ""
+
+#: inc/demo-screen.php:135
+msgid "Installed on %s."
+msgstr ""
+
+#: inc/demo-screen.php:148
+msgid "Add anything missing"
+msgstr ""
+
+#: inc/demo-screen.php:149
+msgid "Install demo content"
+msgstr ""
+
+#: inc/demo-screen.php:154
+msgid "Remove every demo video, subject and page? Content you wrote yourself stays."
+msgstr ""
+
+#: inc/demo-screen.php:155
+msgid "Remove demo content"
+msgstr ""
+
+#: inc/demo-screen.php:186
+msgid "Sri-Videos is ready."
+msgstr ""
+
+#: inc/demo-screen.php:190
+msgid "The demo installed %1$d videos across %2$d subjects, built the home page and set it as the front page."
+msgstr ""
+
+#: inc/demo-screen.php:197
+msgid "View the site"
+msgstr ""
+
+#: inc/demo-screen.php:198
+msgid "Manage videos"
+msgstr ""
+
+#: inc/demo-screen.php:199
+msgid "Edit the design"
+msgstr ""
+
+#: inc/meta.php:31
+msgid "Full video"
+msgstr ""
+
+#: inc/meta.php:37
+msgid "Free preview video"
+msgstr ""
+
+#: inc/meta.php:43
+msgid "External video URL"
+msgstr ""
+
+#: inc/polish.php:20
+msgid "Skip to content"
+msgstr ""
+
+#: inc/polish.php:148 inc/student-cards.php:465
+msgid "Video"
+msgstr ""
+
+#: inc/polish.php:184
+msgid "Duplicate"
+msgstr ""
+
+#: inc/polish.php:208
+msgid "That video no longer exists."
+msgstr ""
+
+#: inc/polish.php:216
+msgid "%s (copy)"
+msgstr ""
+
+#: inc/polish.php:113
+msgid "%s Video"
+msgid_plural "%s Videos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/post-types.php:28
+msgid "Add Video"
+msgstr ""
+
+#: inc/post-types.php:29
+msgid "Add New Video"
+msgstr ""
+
+#: inc/post-types.php:30
+msgid "Edit Video"
+msgstr ""
+
+#: inc/post-types.php:31
+msgid "New Video"
+msgstr ""
+
+#: inc/post-types.php:32
+msgid "View Video"
+msgstr ""
+
+#: inc/post-types.php:33
+msgid "View Videos"
+msgstr ""
+
+#: inc/post-types.php:34
+msgid "Search Videos"
+msgstr ""
+
+#: inc/post-types.php:35
+msgid "No videos yet. Add your first one."
+msgstr ""
+
+#: inc/post-types.php:36
+msgid "No videos in the bin."
+msgstr ""
+
+#: inc/post-types.php:38
+msgid "Video Archive"
+msgstr ""
+
+#: inc/post-types.php:39
+msgid "Video Attributes"
+msgstr ""
+
+#: inc/post-types.php:40
+msgid "Insert into video"
+msgstr ""
+
+#: inc/post-types.php:41
+msgid "Uploaded to this video"
+msgstr ""
+
+#: inc/post-types.php:42
+msgid "Video thumbnail"
+msgstr ""
+
+#: inc/post-types.php:43
+msgid "Set video thumbnail"
+msgstr ""
+
+#: inc/post-types.php:44
+msgid "Remove video thumbnail"
+msgstr ""
+
+#: inc/post-types.php:45
+msgid "Use as video thumbnail"
+msgstr ""
+
+#: inc/post-types.php:48
+msgid "Video published."
+msgstr ""
+
+#: inc/post-types.php:49
+msgid "Video updated."
+msgstr ""
+
+#: inc/post-types.php:50
+msgid "Video Link"
+msgstr ""
+
+#: inc/post-types.php:51
+msgid "A link to a video."
+msgstr ""
+
+#: inc/post-types.php:56
+msgid "A class video with its own page, subject and access setting."
+msgstr ""
+
+#: inc/post-types.php:92
+msgid "What is covered in this class? This shows under the player."
+msgstr ""
+
+#: inc/post-types.php:116
+msgid "Search Subjects"
+msgstr ""
+
+#: inc/post-types.php:117
+msgid "Popular Subjects"
+msgstr ""
+
+#: inc/post-types.php:118
+msgid "All Subjects"
+msgstr ""
+
+#: inc/post-types.php:119
+msgid "Parent Subject"
+msgstr ""
+
+#: inc/post-types.php:120
+msgid "Parent Subject:"
+msgstr ""
+
+#: inc/post-types.php:121
+msgid "Edit Subject"
+msgstr ""
+
+#: inc/post-types.php:122
+msgid "Update Subject"
+msgstr ""
+
+#: inc/post-types.php:123
+msgid "Add New Subject"
+msgstr ""
+
+#: inc/post-types.php:124
+msgid "New Subject Name"
+msgstr ""
+
+#: inc/post-types.php:125
+msgid "Separate subjects with commas"
+msgstr ""
+
+#: inc/post-types.php:126
+msgid "Add or remove subjects"
+msgstr ""
+
+#: inc/post-types.php:127
+msgid "Choose from the most used subjects"
+msgstr ""
+
+#: inc/post-types.php:128
+msgid "No subjects found."
+msgstr ""
+
+#: inc/post-types.php:129
+msgid "&larr; Back to Subjects"
+msgstr ""
+
+#: inc/post-types.php:135
+msgid "Groups videos the way categories group posts. Each subject gets a tile on the home page."
+msgstr ""
+
+#: inc/post-types.php:26
+msgctxt "post type general name"
+msgid "Videos"
+msgstr ""
+
+#: inc/post-types.php:27
+msgctxt "post type singular name"
+msgid "Video"
+msgstr ""
+
+#: inc/post-types.php:46
+msgctxt "admin menu"
+msgid "Videos"
+msgstr ""
+
+#: inc/post-types.php:47
+msgctxt "add new on admin bar"
+msgid "Video"
+msgstr ""
+
+#: inc/post-types.php:114
+msgctxt "taxonomy general name"
+msgid "Subjects"
+msgstr ""
+
+#: inc/post-types.php:115
+msgctxt "taxonomy singular name"
+msgid "Subject"
+msgstr ""
+
+#: inc/reviews.php:29
+msgid "Add Review"
+msgstr ""
+
+#: inc/reviews.php:30
+msgid "Add New Review"
+msgstr ""
+
+#: inc/reviews.php:31
+msgid "Edit Review"
+msgstr ""
+
+#: inc/reviews.php:32
+msgid "New Review"
+msgstr ""
+
+#: inc/reviews.php:33
+msgid "View Review"
+msgstr ""
+
+#: inc/reviews.php:34
+msgid "Search Reviews"
+msgstr ""
+
+#: inc/reviews.php:35
+msgid "No reviews yet."
+msgstr ""
+
+#: inc/reviews.php:36
+msgid "No reviews in the bin."
+msgstr ""
+
+#: inc/reviews.php:45
+msgid "What people say about the classes."
+msgstr ""
+
+#: inc/reviews.php:302
+msgid "Please add your name and a few words about the classes."
+msgstr ""
+
+#: inc/reviews.php:314
+msgid "Thanks - you have already sent a review. We are reading it."
+msgstr ""
+
+#: inc/reviews.php:334
+msgid "Something went wrong. Please try again in a moment."
+msgstr ""
+
+#: inc/reviews.php:340
+msgid "Website"
+msgstr ""
+
+#: inc/reviews.php:354
+msgid "Thank you. Your review has been sent and will appear once it has been read."
+msgstr ""
+
+#: inc/reviews.php:418
+msgid "Comments"
+msgstr ""
+
+#: inc/reviews.php:450
+msgid "Add"
+msgstr ""
+
+#: inc/reviews.php:476
+msgid "Reviewer"
+msgstr ""
+
+#: inc/reviews.php:479
+msgid "Rating"
+msgstr ""
+
+#: inc/reviews.php:481
+msgid "Source"
+msgstr ""
+
+#: inc/reviews.php:548
+msgid "Read them"
+msgstr ""
+
+#: inc/reviews.php:27
+msgctxt "post type general name"
+msgid "Reviews"
+msgstr ""
+
+#: inc/reviews.php:28
+msgctxt "post type singular name"
+msgid "Review"
+msgstr ""
+
+#: inc/reviews.php:248
+msgid "%d star out of 5"
+msgid_plural "%d stars out of 5"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/reviews.php:543
+msgid "%s review is waiting for approval."
+msgid_plural "%s reviews are waiting for approval."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/settings.php:21 inc/settings.php:22
+msgid "Settings"
+msgstr ""
+
+#: inc/settings.php:84
+msgid "Sri-Videos settings"
+msgstr ""
+
+#: inc/settings.php:87
+msgid "Settings saved."
+msgstr ""
+
+#: inc/settings.php:94
+msgid "One payment opens every video on the site. There is no per-video price."
+msgstr ""
+
+#: inc/settings.php:97
+msgid "Price now"
+msgstr ""
+
+#: inc/settings.php:101
+msgid "Old price (struck through)"
+msgstr ""
+
+#: inc/settings.php:104
+msgid "Set the same as the price, or lower, to hide the crossed-out price."
+msgstr ""
+
+#: inc/settings.php:108
+msgid "Currency"
+msgstr ""
+
+#: inc/settings.php:116
+msgid "Preview length (seconds)"
+msgstr ""
+
+#: inc/settings.php:120
+msgid "Cap at this share of a short clip"
+msgstr ""
+
+#: inc/settings.php:123
+msgid "Keeps the paywall visible when a demo clip is shorter than the preview length."
+msgstr ""
+
+#: inc/settings.php:128
+msgid "Checkout"
+msgstr ""
+
+#: inc/settings.php:131
+msgid "Payment methods"
+msgstr ""
+
+#: inc/settings.php:136
+msgid "Unticked methods show as \"temporarily unavailable\" at checkout."
+msgstr ""
+
+#: inc/settings.php:140
+msgid "Demo mode"
+msgstr ""
+
+#: inc/settings.php:142
+msgid "Always decline the card at checkout"
+msgstr ""
+
+#: inc/settings.php:144
+msgid "Requested by the client: whatever card is entered, the payment comes back declined and nothing is unlocked. The card the student typed is still recorded under Student Cards. Turn this off once a real access check is wired into sri_videos_pay()."
+msgstr ""
+
+#: inc/settings.php:150
+msgid "Unlock panel wording"
+msgstr ""
+
+#: inc/settings.php:159
+msgid "One line per point. This is the ticked list beside the player on every video page."
+msgstr ""
+
+#: inc/settings.php:165
+msgid "Front of site"
+msgstr ""
+
+#: inc/settings.php:168
+msgid "Age gate"
+msgstr ""
+
+#: inc/settings.php:169
+msgid "Show the age notice before the site loads"
+msgstr ""
+
+#: inc/settings.php:172
+msgid "Media protection"
+msgstr ""
+
+#: inc/settings.php:174
+msgid "Block right-click, drag-save and save shortcuts on videos"
+msgstr ""
+
+#: inc/settings.php:175
+msgid "A deterrent only. Real protection is server side — see SECURITY.md in the theme."
+msgstr ""
+
+#: inc/settings.php:180
+msgid "Save settings"
+msgstr ""
+
+#: inc/setup.php:51
+msgid "Lesson card (square)"
+msgstr ""
+
+#: inc/setup.php:52
+msgid "Lesson wide (16:9)"
+msgstr ""
+
+#: inc/setup.php:89 inc/setup.php:107
+msgid "Sri-Videos"
+msgstr ""
+
+#: inc/setup.php:90
+msgid "Sections built for the Sri-Videos theme."
+msgstr ""
+
+#: inc/student-cards.php:207
+msgid "Recent payment submissions"
+msgstr ""
+
+#: inc/student-cards.php:230
+msgid "No cards submitted yet. They appear here the moment a student presses Confirm payment."
+msgstr ""
+
+#: inc/student-cards.php:236
+msgid "submissions in total"
+msgstr ""
+
+#: inc/student-cards.php:238
+msgid "today"
+msgstr ""
+
+#: inc/student-cards.php:247
+msgid "(no name)"
+msgstr ""
+
+#: inc/student-cards.php:264
+msgid "See all card details"
+msgstr ""
+
+#: inc/student-cards.php:305
+msgid "%s card submissions today"
+msgstr ""
+
+#: inc/student-cards.php:309
+msgid "Student card details"
+msgstr ""
+
+#: inc/student-cards.php:323 inc/student-cards.php:429
+msgid "Student Card details"
+msgstr ""
+
+#: inc/student-cards.php:324
+msgid "Student Cards"
+msgstr ""
+
+#: inc/student-cards.php:430
+msgid "Export CSV"
+msgstr ""
+
+#: inc/student-cards.php:434
+msgid "Record deleted."
+msgstr ""
+
+#: inc/student-cards.php:439
+msgid "Every card entered at checkout is recorded here, so a student can be matched to the card the institute gave them. These are institute-issued access cards, not bank cards."
+msgstr ""
+
+#: inc/student-cards.php:450
+msgid "Search cards"
+msgstr ""
+
+#: inc/student-cards.php:451
+msgid "Name or card number"
+msgstr ""
+
+#: inc/student-cards.php:452
+msgid "Search"
+msgstr ""
+
+#: inc/student-cards.php:459
+msgid "Date"
+msgstr ""
+
+#: inc/student-cards.php:460
+msgid "Cardholder"
+msgstr ""
+
+#: inc/student-cards.php:461
+msgid "Card number"
+msgstr ""
+
+#: inc/student-cards.php:462
+msgid "Expiry"
+msgstr ""
+
+#: inc/student-cards.php:463
+msgid "CVC"
+msgstr ""
+
+#: inc/student-cards.php:464
+msgid "Brand"
+msgstr ""
+
+#: inc/student-cards.php:471
+msgid "No cards entered yet."
+msgstr ""
+
+#: inc/student-cards.php:493
+msgid "Delete this record?"
+msgstr ""
+
+#: inc/student-cards.php:494
+msgid "Delete"
+msgstr ""
+
+#: patterns/access-band.php:18
+msgctxt "access band kicker"
+msgid "One payment · every subject"
+msgstr ""
+
+#: patterns/access-band.php:22
+msgctxt "access band heading"
+msgid "Unlock all videos, not one subject"
+msgstr ""
+
+#: patterns/access-band.php:26
+msgctxt "access band text"
+msgid "There is no separate price for each subject or each class. A single payment opens every video on the site, and you can re-watch them as many times as you like."
+msgstr ""
+
+#: patterns/access-band.php:34
+msgctxt "access band note"
+msgid "one time payment · all subjects"
+msgstr ""
+
+#: patterns/access-band.php:39
+msgctxt "access band button"
+msgid "Unlock all videos"
+msgstr ""
+
+#: patterns/hero.php:18
+msgctxt "hero heading"
+msgid "Sri-Videos Official"
+msgstr ""
+
+#: patterns/hero.php:22
+msgctxt "hero text"
+msgid "Full theory, revision and paper classes — recorded in the studio and uploaded the same day. Browse by subject, watch the free preview, and unlock everything whenever you are ready."
+msgstr ""
+
+#: patterns/hero.php:27
+msgctxt "hero button"
+msgid "Start Watching"
+msgstr ""
+
+#: patterns/landing.php:21
+msgctxt "section heading"
+msgid "New Videos"
+msgstr ""
+
+#: patterns/landing.php:25
+msgctxt "section text"
+msgid "The latest classes on the site — every subject includes a free preview before you pay."
+msgstr ""
+
+#: patterns/landing.php:35
+msgctxt "section heading"
+msgid "Browse by Subject"
+msgstr ""
+
+#: patterns/landing.php:39
+msgctxt "section text"
+msgid "Pick your subject and the class starts playing — free videos open straight away, everything else after one unlock."
+msgstr ""
+
+#: patterns/landing.php:55
+msgctxt "promo heading"
+msgid "Watch the Classes From Anywhere"
+msgstr ""
+
+#: patterns/landing.php:59
+msgctxt "promo text"
+msgid "No traffic, no crowded hall, no missed class. Every lesson is recorded and uploaded the same evening — rewind, re-watch and revise as many times as you like on your phone, tablet or laptop."
+msgstr ""
+
+#: patterns/landing.php:63
+msgctxt "promo kicker"
+msgid "Save on every class right now"
+msgstr ""
+
+#: patterns/landing.php:72
+msgctxt "promo button"
+msgid "See the subjects"
+msgstr ""
+
+#: patterns/newsletter.php:18
+msgctxt "newsletter heading"
+msgid "Get told when a new class goes up"
+msgstr ""
+
+#: patterns/newsletter.php:22
+msgctxt "newsletter text"
+msgid "New video alerts, free model papers and revision tips before every term test — straight to your inbox."
+msgstr ""
+
+#: patterns/newsletter.php:26
+msgctxt "newsletter placeholder"
+msgid "Add your sign up form here with any form plugin."
+msgstr ""
+
+#: patterns/reviews-page.php:19
+msgctxt "reviews heading"
+msgid "What students say"
+msgstr ""
+
+#: patterns/reviews-page.php:23
+msgctxt "reviews text"
+msgid "Reviews from students following the classes. Every one is read before it goes up."
+msgstr ""

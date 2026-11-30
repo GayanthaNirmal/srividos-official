@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/review-form",
+	"title": "Leave a review",
+	"category": "sri-videos",
+	"icon": "edit",
+	"description": "A star rating and a box to write in. Reviews are held for approval before they appear.",
+	"keywords": [ "review", "rating", "form", "feedback" ],
+	"textdomain": "sri-videos",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": { "margin": true }
+	},
+	"attributes": {
+		"heading":     { "type": "string", "default": "Leave a review" },
+		"intro":       { "type": "string", "default": "Tell other students what the classes are like. Reviews are read before they go up." },
+		"buttonLabel": { "type": "string", "default": "Send review" }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

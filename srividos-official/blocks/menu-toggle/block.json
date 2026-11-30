@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/menu-toggle",
+	"title": "Mobile menu button",
+	"category": "sri-videos",
+	"icon": "menu",
+	"description": "The button that opens the navigation on small screens.",
+	"keywords": [ "menu", "mobile", "burger" ],
+	"textdomain": "sri-videos",
+	"supports": { "html": false },
+	"attributes": {},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

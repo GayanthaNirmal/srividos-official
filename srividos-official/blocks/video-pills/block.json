@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/video-pills",
+	"title": "Video tags",
+	"category": "sri-videos",
+	"icon": "tag",
+	"description": "The row of small tags under the title: subject, class label, duration and access.",
+	"keywords": [ "tags", "pills", "meta", "subject" ],
+	"textdomain": "sri-videos",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": { "margin": true }
+	},
+	"attributes": {
+		"showSubject":  { "type": "boolean", "default": true },
+		"showLabel":    { "type": "boolean", "default": true },
+		"showDuration": { "type": "boolean", "default": true },
+		"showAccess":   { "type": "boolean", "default": true },
+		"freeText":     { "type": "string",  "default": "Free lesson" },
+		"paidText":     { "type": "string",  "default": "Paid lesson" },
+		"unlockedText": { "type": "string",  "default": "Unlocked" }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sri-videos/related",
+	"title": "More videos",
+	"category": "sri-videos",
+	"icon": "controls-repeat",
+	"description": "Videos from the same subject, topped up with recent ones from elsewhere.",
+	"keywords": [ "related", "recommended", "more" ],
+	"textdomain": "sri-videos",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"attributes": {
+		"count":    { "type": "number",  "default": 8 },
+		"columns":  { "type": "number",  "default": 4 },
+		"headline": { "type": "string",  "default": "More from" },
+		"note":     { "type": "string",  "default": "Paid videos show a free preview first — one unlock opens them all." },
+		"showLink": { "type": "boolean", "default": true }
+	},
+	"editorScript": "sri-videos-blocks",
+	"render": "file:./render.php"
+}
